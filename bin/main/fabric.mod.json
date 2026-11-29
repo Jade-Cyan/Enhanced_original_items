@@ -1,0 +1,29 @@
+{
+    "schemaVersion": 1,
+    "id": "enhanced_original_items",
+    "version": "${version}",
+    "name": "Enhanced_original_items",
+    "description": "A Minecraft mod about Enhances vanilla items without adding new ones.",
+    "authors": ["Jade_Cyan"],
+    "contact": {
+        "homepage": "https://github.com/Jade-Cyan",
+        "sources": "https://github.com/Jade-Cyan"
+    },
+    "license": "MIT",
+    "icon": "assets/enhanced_original_items/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "com.JadeCyan.Enhanced_original_items.Enhanced_original_items"
+        ]
+    },
+    "mixins": [
+        "enhanced_original_items.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.15.0",
+        "minecraft": "~1.20.1",
+        "java": ">=17",
+        "fabric-language-kotlin": ">=1.12.0+kotlin.2.0.10"
+    }
+}
