@@ -49,17 +49,13 @@ tasks.withType<JavaCompile>().configureEach {
 
 java {
     withSourcesJar()
-    // 🚨 核心：直接指定工具链的绝对路径，不让它自己去猜
     toolchain {
         languageVersion.set(JavaLanguageVersion.of(17))
     }
 }
 
 kotlin {
-    // 🚨 这里同样写死绝对路径
     jvmToolchain(17)
-    // 如果上面这行还报错，就用下面这行（注意路径要用双斜杠或者正斜杠）
-    // kotlinOptions.jvmTarget = "17"
 }
 
 tasks.jar {

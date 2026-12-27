@@ -5,7 +5,7 @@ color 0A
 cd /d "%~dp0"
 
 echo =======================================
-echo   Building SleepWalk Studio Mod...
+echo   Building Mod...
 echo =======================================
 
 :: Check if JAVA_HOME is set. If not, remind the user.
